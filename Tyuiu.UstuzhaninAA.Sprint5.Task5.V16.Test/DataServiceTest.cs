@@ -15,7 +15,7 @@ namespace Tyuiu.UstuzhaninAA.Sprint5.Task5.V16.Test
             string path = @"C:\Users\Andre\source\repos\Tyuiu.UstuzhaninAA.Sprint5\Tyuiu.UstuzhaninAA.Sprint5.Task5.V16\InPutDataFileTask5V16.txt.txt";
 
             double res = ds.LoadFromDataFile(path);
-            double wait = 0;
+            double wait = -10;
 
             Assert.AreEqual(wait, res);
         }

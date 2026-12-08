@@ -21,7 +21,7 @@ namespace Tyuiu.UstuzhaninAA.Sprint5.Task5.V16.Lib
                 if (double.TryParse(normalized, NumberStyles.Any, CultureInfo.InvariantCulture, out double val))
                 {
                     val = Math.Round(val, 3);
-                    if (val % 1 == 0 && (long)val % 10 == 0)
+                    if (val % 1 == 0 && val != 0 && (long)val % 10 == 0)
                     {
                         if (!found || val > maxVal)
                         {
